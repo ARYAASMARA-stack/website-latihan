@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Latihan Web</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <style>
+       
+/* PENGATURAN DASAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    width: 1200px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12pt;
+    color: #333444;
+    background-color: rgb(145, 58, 58);
+}
+
+/* HEADER */
+.kepala {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    min-height: 100px;
+}
+
+/* MENU NAVIGASI */
+.menu {
+    background-color: #333444;
+    padding: 10px;
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu ul li {
+    padding: 10px 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: yellow;
+}
+
+/* SIDEBAR */
+.samping {
+    float: left;
+    width: 30%;
+    min-height: 400px;
+    padding: 20px;
+    background-color: #eeeeee;
+}
+
+.samping .profil {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.samping h3 {
+    text-align: center;
+}
+
+/* KONTEN UTAMA */
+.tengah {
+    float: left;
+    width: 70%;
+    min-height: 400px;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+/* FOOTER */
+.kaki {
+    clear: both;
+    background-color: #333444;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    min-height: 80px;
+}
+
+/* RESPONSIVE UNTUK HP */
+@media only screen and (max-width: 576px) {
+    body {
+        width: 100%;
+        margin: auto;
+        font-size: 11pt;
+    }
+
+    .kepala {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .menu {
+        width: 100%;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu ul li {
+        padding: 12px;
+    }
+
+    .samping {
+        width: 100%;
+        float: none;
+        min-height: auto;
+        text-align: center;
+    }
+
+    .samping .profil {
+        max-width: 150px;
+    }
+
+    .tengah {
+        width: 100%;
+        float: none;
+        min-height: 300px;
+    }
+
+    .kaki {
+        width: 100%;
+    }
+}
+
+/* RESPONSIVE UNTUK LAPTOP/KOMPUTER */
+@media only screen and (min-width: 577px) {
+    body {
+        width: 1200px;
+        max-width: 100%;
+        margin: auto;
+    }
+
+    .menu ul {
+        flex-direction: row;
+    }
+
+    .samping {
+        width: 30%;
+        float: left;
+    }
+
+    .tengah {
+        width: 70%;
+        float: left;
+    }
+}
+
+    </style>
+    <body>
+        <div class="kepala">
+            <h1>Header</h1>
+        </div>
+
+        <div class="menu">
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Profil</a></li>
+                <li><a href="#">Artikel</a></li>
+                <li><a href="#">Porto</a></li>
+                <li><a href="#">Kontak</a></li>
+            </ul>
+        </div>
+
+        <div class="samping">
+            <h3>Tentang Penulis</h3>
+            <img src="img/logo.jpg" class="profil">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque nisi in eaque culpa ratione? Magni repellat fugiat fugit nulla doloribus dolorum ab deserunt quo exercitationem aperiam ad neque, sint quia.</p>
+        </div>
+
+        <div class="tengah">
+            <h3>Konten</h3>
+        </div>
+
+        <div class="kaki">
+            <h3>Footer</h3>
+        </div>
+    </body>
+</html>
